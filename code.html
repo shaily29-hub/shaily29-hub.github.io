@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Shaily Verma, computer science student and full-stack developer.">
+  <title>Shaily Verma | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="code.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Shaily Verma</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" class="theme-btn" type="button">🌙 Dark</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Hi, I'm Shaily 👋</h1>
+      <p>Computer science student and full-stack developer who builds practical, user-friendly web apps.</p>
+      <a class="btn" href="#projects">View Projects</a>
+      <a class="btn btn-outline" href="#contact">Contact Me</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>I'm a computer science engineering student focused on full-stack development. I also serve as Secretary of my college's IEEE Student Chapter and Vice President of IEEE Women in Engineering.</p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Feasto</h3>
+          <p>An AI-powered food delivery platform with smart recommendations and a smooth ordering flow.</p>
+          <a class="btn" href="https://github.com/shaily29-hub/Feasto-AI-Powered-Food-Ordering-System" target="_blank" rel="noopener">View Project</a>
+        </article>
+        <article class="card">
+          <h3>SkillPilot</h3>
+          <p>An AI resume analyzer and mock interview platform that helps students prepare for placements.</p>
+          <a class="btn" href="https://github.com/shaily29-hub/Skillpilot" target="_blank" rel="noopener">View Project</a>
+        </article>
+        <article class="card">
+          <h3>Employee Management System</h3>
+          <p>A React app that helps companies manage their employee data.</p>
+          <a class="btn" href="https://github.com/shaily29-hub/EmployeeManagementSystem" target="_blank" rel="noopener">View Project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Want to work together? Email me at <a href="mailto:vermashaily492@example.com">vermashaily492@example.com</a> or send a message below.</p>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com">
+        <small class="error" id="emailError" aria-live="polite"></small>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Your message"></textarea>
+        <button class="btn" type="submit">Send</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">&copy; 2026 Shaily Verma</footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="code.js"></script>
+</body>
+</html>
